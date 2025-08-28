@@ -1,0 +1,25 @@
+[
+    {
+        "id": 1,
+        "cpf": 12345678900,
+        "nome": "Edson Arantes do Nascimento",
+        "sobrenome": "Pelé",
+        "cidade": "23 de outubro de 1940",
+        "pais": "1.283 gols",
+        "link": "",
+        "imagem": "<img src='img/nirvana.jpg' width= '200px'>"
+    },
+
+    {
+        "id": 2,
+        "cpf": 63728483953,
+        "nome": "Felipe",
+        "sobrenome": "Henrique",
+        "cidade": "Maceió",
+        "pais": "Argentina",
+        "link": "",
+        "imagem": "<img src='img/nirvana.jpg' width='200px'>"
+    }
+
+
+]
